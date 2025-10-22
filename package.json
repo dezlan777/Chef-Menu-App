@@ -1,0 +1,25 @@
+{
+  "name": "Christoffel's Menu",
+  "version": "1.0.0",
+  "private": true,
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "clean": "expo prebuild --clean"
+  },
+  "dependencies": {
+    "expo": "~54.0.19",
+    "react": "18.3.1",
+    "react-native": "0.76.1",
+    "@react-navigation/native": "^7.1.18",
+    "@react-navigation/native-stack": "^7.5.0",
+    "react-native-screens": "~4.16.0",
+    "react-native-safe-area-context": "~5.6.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "@types/react": "^18.2.6",
+    "@types/react-native": "^0.72.8"
+  }
+}
